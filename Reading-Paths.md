@@ -1,0 +1,58 @@
+# Reading Paths
+
+You do not have to read the whole repository in order. Pick the path that fits
+why you are here.
+
+## I Want To Understand The Idea
+
+- [README](https://github.com/Sapientropic/AIppocampus/blob/main/README.md)
+- [Roadmap](https://github.com/Sapientropic/AIppocampus/blob/main/docs/roadmap.md)
+- [The Unfinished Map](https://github.com/Sapientropic/AIppocampus/blob/main/docs/the-unfinished-map.md)
+
+This path explains the product promise: source-backed continuity without false
+claims of innate model memory.
+
+## I Want To Try It
+
+- [Getting Started](Getting-Started)
+- [Install Guide](https://github.com/Sapientropic/AIppocampus/blob/main/docs/install-guide.md)
+- [Demo Scenarios](https://github.com/Sapientropic/AIppocampus/blob/main/docs/demo-scenarios.md)
+
+This path is for a local first trial. Start small, with a workspace you are
+comfortable using as test material.
+
+## I Want To Build On It
+
+- [Architecture Overview](https://github.com/Sapientropic/AIppocampus/blob/main/docs/architecture-overview.md)
+- [Public API](https://github.com/Sapientropic/AIppocampus/blob/main/docs/public-api.md)
+- [Runtime Script Map](https://github.com/Sapientropic/AIppocampus/blob/main/docs/runtime-script-map.md)
+
+This path covers the shape of the code and the supported public boundary.
+
+## I Care About Privacy
+
+- [Privacy and Data Boundary](Privacy-and-Data-Boundary)
+- [Privacy Security Checklist](https://github.com/Sapientropic/AIppocampus/blob/main/docs/privacy-security-checklist.md)
+- [Public Core Boundary](https://github.com/Sapientropic/AIppocampus/blob/main/docs/public-core-boundary.md)
+
+This path explains what is public project code, what is private memory data, and
+where sync needs encryption.
+
+## I Want The Research Trail
+
+- [Research Notes](https://github.com/Sapientropic/AIppocampus/blob/main/docs/research/README.md)
+- [Source as World, Interpretation as Weather](https://github.com/Sapientropic/AIppocampus/blob/main/docs/research/source-as-world.md)
+- [Ambient Associative Recall](https://github.com/Sapientropic/AIppocampus/blob/main/docs/research/ambient-associative-recall.md)
+- [Journey Tracking](https://github.com/Sapientropic/AIppocampus/blob/main/docs/research/journey-tracking.md)
+
+Research notes are not runtime contracts. They are where the project explores
+what long-running continuity could become.
+
+## I Want To Contribute
+
+- [Docs Map](https://github.com/Sapientropic/AIppocampus/blob/main/docs/README.md)
+- [Roadmap Project](https://github.com/users/Sapientropic/projects/1)
+- [Open Issues](https://github.com/Sapientropic/AIppocampus/issues)
+
+Issues and the Project are the executable work queue. Docs carry context and
+evidence. Discussions are good for questions before something becomes a task.
