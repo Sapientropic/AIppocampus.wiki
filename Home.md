@@ -1,10 +1,15 @@
 # AIppocampus
 
+![Frosted yellow flowers at sunrise](images/frosted-daisy-sunrise.jpg)
+
 AIppocampus is a memory layer for long-running relationships with AI agents.
 
 It helps an agent catch up from source-backed history instead of pretending it
 magically remembers. The goal is simple: when you come back days, weeks, or
 months later, the thread of the journey is still there.
+
+> Source-backed continuity for agents that should not have to begin again from
+> nowhere.
 
 ## Start Here
 
@@ -28,6 +33,16 @@ It is built around three commitments:
 - Quiet by default. Memory should surface when it helps, not make every prompt
   feel over-personalized.
 - Local first. Private memory data belongs to the person who created it.
+
+## Living Threads
+
+Some parts of the project are easier to understand as conversations before they
+become implementation work:
+
+- [Why I still choose to open source AIppocampus](https://github.com/Sapientropic/AIppocampus/discussions/287)
+- [Fresh context should be a baseline, not a fate](https://github.com/Sapientropic/AIppocampus/discussions/380)
+- [AIppocampus as a source-backed familiarity layer](https://github.com/Sapientropic/AIppocampus/discussions/249)
+- [AIppocampus as a local hippocampal layer for search decisions](https://github.com/Sapientropic/AIppocampus/discussions/240)
 
 ## The Canonical Docs
 
