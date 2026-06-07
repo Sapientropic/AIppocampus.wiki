@@ -14,8 +14,12 @@ months later, the thread of the journey is still there.
 ## Start Here
 
 - [Getting Started](Getting-Started) - install paths and first checks.
+- [First Recall and Onboarding](First-Recall-and-Onboarding) - the first
+  source-backed recall loop, step by step.
 - [Reading Paths](Reading-Paths) - where to go if you are a user, builder,
   researcher, or contributor.
+- [Deep Dive Map](Deep-Dive-Map) - the full wiki map, organized by system area.
+- [Glossary](Glossary) - short definitions for the recurring terms.
 - [Privacy and Data Boundary](Privacy-and-Data-Boundary) - what stays local,
   what should never be published, and what sync means.
 - [FAQ](FAQ) - short answers to common questions.
@@ -33,6 +37,19 @@ It is built around three commitments:
 - Quiet by default. Memory should surface when it helps, not make every prompt
   feel over-personalized.
 - Local first. Private memory data belongs to the person who created it.
+
+## Deep Dives
+
+The friendly pages below summarize the larger source-backed documentation
+without replacing it:
+
+- [Architecture and Concepts](Architecture-and-Concepts)
+- [Source and Retrieval Pipeline](Source-and-Retrieval-Pipeline)
+- [Hooks and Agent Recall](Hooks-and-Agent-Recall)
+- [MCP and Public API](MCP-and-Public-API)
+- [Privacy, Sync, and Redaction](Privacy-Sync-and-Redaction)
+- [Quality and Maintenance](Quality-and-Maintenance)
+- [Background and Research Routes](Background-and-Research-Routes)
 
 ## Living Threads
 
@@ -52,8 +69,9 @@ truth:
 - [README](https://github.com/Sapientropic/AIppocampus/blob/main/README.md)
 - [Roadmap](https://github.com/Sapientropic/AIppocampus/blob/main/docs/roadmap.md)
 - [Docs Map](https://github.com/Sapientropic/AIppocampus/blob/main/docs/README.md)
-- [Install Guide](https://github.com/Sapientropic/AIppocampus/blob/main/docs/install-guide.md)
-- [Public API](https://github.com/Sapientropic/AIppocampus/blob/main/docs/public-api.md)
+- [Install Guide](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/install-guide.md)
+- [Public API](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/public-api.md)
+- [Coding-Agent Memory Lane](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/coding-agent-memory.md)
 
 ## Why The Name
 

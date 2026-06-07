@@ -33,8 +33,8 @@ The public repository contains:
 
 The public core boundary is documented here:
 
-- [Public Core Boundary](https://github.com/Sapientropic/AIppocampus/blob/main/docs/public-core-boundary.md)
-- [Public API](https://github.com/Sapientropic/AIppocampus/blob/main/docs/public-api.md)
+- [Public Core Boundary](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/public-core-boundary.md)
+- [Public API](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/public-api.md)
 
 ## Sync
 
@@ -46,9 +46,10 @@ when it leaves a trusted device.
 
 Start here:
 
-- [Encrypted Sync v1](https://github.com/Sapientropic/AIppocampus/blob/main/docs/encrypted-sync-v1.md)
-- [Object Storage Providers](https://github.com/Sapientropic/AIppocampus/blob/main/docs/object-storage-providers.md)
-- [Privacy Security Checklist](https://github.com/Sapientropic/AIppocampus/blob/main/docs/privacy-security-checklist.md)
+- [Privacy, Sync, and Redaction](Privacy-Sync-and-Redaction)
+- [Encrypted Sync v1](https://github.com/Sapientropic/AIppocampus/blob/main/docs/architecture/encrypted-sync-v1.md)
+- [Object Storage Providers](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/object-storage-providers.md)
+- [Privacy Security Checklist](https://github.com/Sapientropic/AIppocampus/blob/main/docs/guides/privacy-security-checklist.md)
 
 ## External Models
 

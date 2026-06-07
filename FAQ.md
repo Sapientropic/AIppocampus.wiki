@@ -6,10 +6,22 @@ No. It may use indexes and optional semantic layers, but the core idea is
 source-backed continuity. Summaries and embeddings help navigation. They do not
 replace the original source.
 
+## What is source-backed continuity?
+
+It means the agent should recover or reopen prior source before making strong
+claims about old context. A summary can help the agent navigate, but the source
+is what supports the answer.
+
 ## Does it make the model actually remember me?
 
 No. The foreground model does not gain innate memory. AIppocampus helps the
 agent recover relevant prior source so it can honestly catch up.
+
+## Are Dream or semantic findings facts?
+
+No. Background findings, Dream probes, semantic labels, and recall scents are
+navigation. They may tell the agent where to look next, but they do not become
+evidence until source is reopened.
 
 ## Is this only for coding projects?
 
@@ -23,6 +35,11 @@ Your real memory artifacts: raw rollouts, clean-source exports, registry rows,
 sync bundles, generated indexes, vault exports, and local thread anchors.
 
 See [Privacy and Data Boundary](Privacy-and-Data-Boundary).
+
+## Which integration surface should I use?
+
+Start with the CLI or MCP tools. AIppocampus does not currently promise a broad
+stable Python or TypeScript domain SDK. See [MCP and Public API](MCP-and-Public-API).
 
 ## When should I open an Issue?
 
@@ -46,4 +63,5 @@ Start with:
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [First Recall and Onboarding](First-Recall-and-Onboarding)
 - [Reading Paths](Reading-Paths)
